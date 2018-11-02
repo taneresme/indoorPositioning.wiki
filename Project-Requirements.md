@@ -6,8 +6,8 @@ After a little preliminary research, I discovered that we could not run .NET Cor
 
 According to the descriptions above, I can make a list of the requirements like below:
 
-* Raspberry Pi 3 Model B+: This is a third generation Raspberry Pi which has an onboard Bluetooth module. Also, it is able to run .NET Core Runtime.
-* A cheap version of beacon or a smartphone: It will be used when constituting the fingerprinting database and during tests.
-* .NET Core 2.1: As a development framework.
-* Windows 10 IoT (UWP): As an operating system to run on Raspberry Pi. 
-* A server or a commodity computer: To transmit the collected data, store fingerprinting database and execute the localization algorithm.
+* **Raspberry Pi 3 Model B+:** This is a third generation Raspberry Pi which has an onboard Bluetooth module. Also, it is able to run .NET Core Runtime.
+* **A cheap version of beacon or a smartphone:** It will be used when constituting the fingerprinting database and during tests.
+* **.NET Core 2.1:** As a development framework.
+* **Windows 10 IoT (UWP):** As an operating system to run on Raspberry Pi. 
+* **A server or a commodity computer:** To transmit the collected data, store fingerprinting database and execute the localization algorithm.

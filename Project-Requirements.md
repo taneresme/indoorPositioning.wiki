@@ -11,3 +11,6 @@ According to the descriptions above, I can make a list of the requirements like 
 * **.NET Core 2.1:** As a development framework.
 * **Windows 10 IoT Core:** As an operating system to run on Raspberry Pi. 
 * **A server or a commodity computer:** To transmit the collected data, store fingerprinting database and execute the localization algorithm.
+* **Visual Studio 2017:** As a development environment. There are a few other development tools for .NET Core, but when it comes to developing the applications associated with Bluetooth, we will have to use VS2017 because of the compatibility issues. 
+* **A PC installed Windows 10:** It is a must to have a PC that Windows 10 was installed on to develop applications that can run on the devices such as Raspberry Pi with Windows 10 IoT Core.
+* **ML.NET:** A machine learning algorithms library promoted by Microsoft.
